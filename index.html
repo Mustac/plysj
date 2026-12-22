@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Plysj soft toys to sew</title>
+<meta name="claude:search" content="A website for sewing soft toys at home. Pick a toy such as a teddy bear, whale, penguin or bunny, choose size and fabric colours, download a true-size A4 sewing pattern as PDF, and follow a 3D animation of every step with the right stitch and needle. Includes an animated stitch guide. Bubblegum pink with plump lettering. Also: plushie pattern library, stuffed animal sewing tutorial.">
+<meta name="robots" content="noindex"><!-- remove this line when the patterns are test-sewn and the site is ready to be found in search -->
+<meta name="description" content="Pick a soft toy, print the A4 pattern and follow the 3D sewing steps.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--pink:light-dark(#f7b0c2,#4a1739);--deep:light-dark(#3b1235,#2a0c26);--bg:light-dark(#fff,#1f091c);--soft:light-dark(#fde3ea,#35102c);--ink:light-dark(#3b1235,#ffe3ea);--mute:light-dark(#76506f,#d5a5bd);--thread:light-dark(#d92f16,#ff7a5e);--line:light-dark(#edc3d0,#5d2a4c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bagel Fat One",Figtree,sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}h1{font-size:clamp(36px,5.4vw,60px)}h2{font-size:clamp(29px,3.6vw,42px)}h3{font-size:24px}p{margin:0}
+a{color:inherit}img,canvas{max-width:100%;height:auto;display:block}button,select,input{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--thread);outline-offset:3px;border-radius:8px}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px,calc((100vw - 1240px)/2))}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border:0;border-radius:26px;background:#d92f16;color:#fff;font-weight:700;text-decoration:none}.btn:hover{background:#b92410}.btn:disabled{opacity:.6}
+.gl{position:absolute;inset:0;width:100%!important;height:100%!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#top{background:var(--pink);display:flex;align-items:center;gap:8px 26px;flex-wrap:wrap;padding-block:14px}#top a{text-decoration:none;font-weight:700;min-height:44px;display:inline-flex;align-items:center}#top .logo{font:400 30px/1 "Bagel Fat One",sans-serif;margin-right:auto}#top nav{display:flex;gap:22px}#top nav a:hover{text-decoration:underline;text-decoration-style:dashed;text-underline-offset:6px;text-decoration-thickness:2px}
+</style>
+<header id="top" class="band"><a class="logo" href="#home">Plysj</a><nav><a href="#toys">Toys</a><a href="#stitches">Stitches</a></nav></header>
+
+<main>
+<div id="home">
+<style>
+.hero{background:var(--pink);padding-top:clamp(8px,2vw,24px);padding-bottom:0}.hero .t{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px 48px;align-items:end}.hero p{font-size:19px;max-width:44ch}.hero .btn{margin-top:16px}
+#hero-stage{position:relative;height:clamp(290px,37vw,470px);margin-inline:calc(max(5vw,16px,(100vw - 1240px)/2)*-1);touch-action:pan-y}#hero-tip{position:absolute;bottom:12px;left:0;right:0;text-align:center;font-weight:700;font-size:15px;pointer-events:none}
+.no3d #hero-stage::after{content:"This browser cannot show 3D. Try another one.";position:absolute;inset:40% 0 auto;text-align:center}
+@media(max-width:760px){.hero .t{grid-template-columns:minmax(0,1fr)}#hero-stage{height:112vw;max-height:640px}}
+</style>
+<section class="band hero"><div class="t"><h1>Soft toys you can sew yourself</h1><div><p>Pick a toy, print the pattern on ordinary A4 paper, and follow the 3D animation from flat fabric to finished friend.</p><a class="btn" href="#heart">Start with the heart</a></div></div><div id="hero-stage"><span id="hero-tip">Click a toy to start</span></div></section>
+
+<style>
+.row{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:end;justify-content:space-between;margin-bottom:28px}select{min-height:48px;padding:0 14px;border-radius:14px;border:2px solid var(--line);background:var(--bg);font-size:16px}
+#cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:34px 26px}.card{text-decoration:none;display:flex;flex-direction:column}.card figure{margin:0;background:var(--soft);border-radius:30px;overflow:hidden;aspect-ratio:640/520}.card img{width:100%;height:100%;object-fit:cover;transition:transform .35s}.card:hover img{transform:scale(1.05) rotate(-1.5deg)}.card>div{padding:16px 6px 0}.card h3+p{color:var(--mute);margin-top:6px}.meta{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:10px;font-size:15px}.meta b{color:var(--thread)}
+</style>
+<section class="band" id="toys"><div class="row"><h2>Choose your toy</h2><label>Show <select id="filter"><option value="0">all levels</option><option value="1">first project</option><option value="2">easy</option><option value="3">takes patience</option></select></label></div><div id="cards"></div></section>
+
+<style>
+#how{background:var(--soft)}#how ol{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}#how img{width:100%;aspect-ratio:4/3;border-radius:22px;background:#f9c6d2}#how h3{margin:14px 0 4px;font-size:22px}#how p{color:var(--mute);font-size:16px}@media(max-width:900px){#how ol{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:440px){#how ol{gap:20px 14px}#how h3{font-size:19px}#how p{font-size:15px}}
+</style>
+<section class="band" id="how"><h2>From paper to teddy</h2><ol><li><img alt="Pattern pages and scissors" width="560" height="420"><h3>Print and cut</h3><p>Every piece fits on one A4 sheet. Nothing to tape together.</p></li><li><img alt="Two panels being sewn together" width="560" height="420"><h3>Sew inside out</h3><p>Soft sides facing each other. The seams end up hidden inside.</p></li><li><img alt="Body being filled with stuffing" width="560" height="420"><h3>Turn and stuff</h3><p>Pull it through the gap, fill it, close it with an invisible stitch.</p></li><li><img alt="Finished teddy bear" width="560" height="420"><h3>Add the face</h3><p>Felt eyes and a few stitches give it a character of its own.</p></li></ol></section>
+
+<style>
+#five{background:var(--deep);color:#ffe3ea}#five .row p{max-width:46ch}#stitchcards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}#stitchcards a{text-decoration:none;display:flex;flex-direction:column}#stitchcards img{width:100%;aspect-ratio:1.6;border-radius:18px;background:#f9c6d2;margin-bottom:12px}#stitchcards b{font:400 21px/1.1 "Bagel Fat One",sans-serif}#stitchcards span{color:#eab6c9;font-size:15px;margin-top:4px}#stitchcards a:hover b{text-decoration:underline dashed 2px;text-underline-offset:6px}@media(max-width:980px){#stitchcards{grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr))}}
+</style>
+<section class="band" id="five"><div class="row"><h2>Five stitches are enough</h2><p>Every toy here is made with these. Tap one to see the needle and thread move in slow motion.</p></div><div id="stitchcards"></div></section>
+</div>
+
+<div id="toy" hidden>
+<style>
+.head{background:var(--pink);padding-top:8px;padding-bottom:26px}.head p{font-size:18px;max-width:60ch;margin-top:8px}
+#player{padding-top:0;background:var(--pink);padding-bottom:40px}.pl{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:26px 34px;align-items:start}
+#stage,#g-stage{position:relative;aspect-ratio:4/3;max-height:72vh;width:100%;border-radius:28px;overflow:hidden;background:#f9c6d2;touch-action:pan-y;cursor:grab;color:#3b1235}#stage:active{cursor:grabbing}
+.cap{position:absolute;left:14px;right:14px;bottom:14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;pointer-events:none}#caption{background:#fff;border-radius:16px;padding:9px 16px;font-weight:700;font-size:16px;line-height:1.3}.pill{pointer-events:auto;border:0;border-radius:22px;min-height:44px;padding:0 18px;background:#d92f16;color:#fff;font-weight:700;font-size:15px}#back{position:absolute;top:14px;left:14px;background:#3b1235}
+.ctl{display:flex;align-items:center;gap:8px;margin-top:14px}.ctl button{border:0;background:var(--soft);width:48px;height:48px;border-radius:24px;display:grid;place-items:center;flex:none}.ctl button:hover{background:var(--line)}.ctl #play{background:var(--ink);color:var(--bg);width:56px;height:56px;border-radius:28px}.ctl [aria-pressed=true]{background:var(--thread);color:var(--bg)}.ctl select{margin-left:auto}
+#ticks{display:flex;gap:4px;margin-top:14px;touch-action:none;cursor:pointer}#ticks button{border:0;background:none;padding:12px 0;height:36px;display:block;min-width:0}#ticks button::before{content:none}#ticks i{display:block;height:12px;border-radius:6px;background:var(--thread);width:0}#ticks button{position:relative}#ticks button::after{content:"";position:absolute;inset:12px 0;border-radius:6px;background:var(--soft);z-index:0}#ticks i{position:relative;z-index:1}
+#steps{list-style:none;display:flex;gap:8px;margin:10px 0 0;padding:4px 2px 12px;overflow-x:auto;position:relative}#steps li{flex:none}#steps button{border:0;background:var(--soft);border-radius:22px;min-height:44px;padding:0 16px 0 8px;display:flex;gap:9px;align-items:center;font-size:15px;font-weight:600}#steps b{width:28px;height:28px;border-radius:14px;background:var(--bg);display:grid;place-items:center;font-size:14px}#steps [aria-current]{background:var(--ink);color:var(--bg)}#steps [aria-current] b{color:var(--ink)}#steps .done b{background:var(--thread);color:var(--bg)}
+#panel{padding-top:4px}#s-n{font-weight:700;color:var(--ink)}#panel h2{font-size:clamp(26px,2.7vw,34px);margin:4px 0 12px}#panel ul{margin:14px 0;padding-left:20px}#panel li{margin-bottom:7px}#panel li::marker{color:var(--thread)}
+#s-stitch{background:var(--soft);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center;border:2.5px dashed var(--thread);border-radius:20px;padding:14px 16px}#s-stitch b{font:400 21px/1.1 "Bagel Fat One",sans-serif}#s-stitch p{grid-column:1/-1;font-size:15.5px}#s-tool{font-size:15.5px;margin-top:12px}.chk{display:flex;gap:10px;align-items:center;min-height:44px;margin-top:8px;font-weight:600}.chk input{width:22px;height:22px;accent-color:#d92f16}
+@media(max-width:900px){.pl{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){#stage,#g-stage{aspect-ratio:1/1.05;border-radius:22px}#caption{font-size:15px}.ctl{gap:6px}}
+</style>
+<section class="band head"><h1 id="t-name"></h1><p id="t-blurb"></p></section>
+<section class="band" id="player"><div class="pl"><div><div id="stage" tabindex="0" aria-label="3D animation of the sewing steps. Drag to look around."><button class="pill" type="button" id="back" hidden>Back to the toy</button><div class="cap"><span id="caption" aria-live="polite"></span><button class="pill" type="button" id="badge" hidden></button></div></div>
+<div id="ticks"></div><div class="ctl"><button type="button" id="prev" aria-label="Previous step"></button><button type="button" id="play" aria-label="Pause"></button><button type="button" id="next" aria-label="Next step"></button><button type="button" id="loop" aria-label="Repeat this step" aria-pressed="false" title="Repeat this step"></button><select id="speed" aria-label="Speed"><option value=".5">Slow</option><option value="1" selected>Normal</option><option value="2">Fast</option></select></div></div>
+<div id="panel"><p id="s-n"></p><h2 id="s-title"></h2><p id="s-what"></p><ul id="s-list"></ul><div id="s-stitch"><b></b><button type="button" class="pill" id="s-look">See it up close</button><p></p></div><p id="s-tool"></p><label class="chk"><input type="checkbox" id="s-done"> I have done this step</label></div></div><ol id="steps"></ol></section>
+
+<style>
+#make{background:var(--soft)}.mk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px 56px}.mk h2{margin-bottom:20px}#sizes{display:flex;gap:10px;margin-bottom:22px}#sizes label{flex:1;position:relative}#sizes input,#colors input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}#sizes span{display:block;text-align:center;border-radius:20px;background:var(--bg);padding:12px 6px;font-size:16px}#sizes b{display:block;font:400 28px/1 "Bagel Fat One",sans-serif}#sizes input:checked+span{background:var(--ink);color:var(--bg)}#sizes input:focus-visible+span,#colors input:focus-visible+span{outline:3px solid var(--thread);outline-offset:3px}
+#colors fieldset{border:0;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:0}#colors legend{font-weight:700;margin-bottom:2px;padding:0}#colors label{position:relative;width:44px;height:44px;display:grid;place-items:center}#colors span{width:34px;height:34px;border-radius:17px;box-shadow:inset 0 0 0 1.5px #3b123533}#colors input:checked+span{outline:3px solid var(--ink);outline-offset:3px;width:30px;height:30px}
+#facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px;margin:26px 0 0}#facts div{display:flex;flex-direction:column-reverse}#facts dd{margin:0;font:400 30px/1.1 "Bagel Fat One",sans-serif}#facts dt{color:var(--mute);font-size:15.5px}#need{list-style:none;margin:0;padding:0}#need li{padding:11px 0;border-bottom:2px dashed var(--line)}
+#pat .row p{max-width:52ch;margin-top:10px}#pat .go{display:flex;flex-direction:column;gap:8px;align-items:flex-start}#pdfmsg{font-size:15px;color:var(--mute);min-height:1.5em}#pages{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),380px));gap:24px}#pages canvas{width:100%;height:auto;border-radius:4px;box-shadow:0 3px 18px #3b12352e}
+#safe{background:var(--deep);color:#ffe3ea}#safe div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:18px 48px}@media(max-width:800px){.mk,#safe div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="make"><div class="mk"><div><h2>Make it yours</h2><div id="sizes" role="radiogroup" aria-label="Size"></div><div id="colors"></div><dl id="facts"></dl></div><div><h2>You need</h2><ul id="need"></ul></div></div></section>
+<section class="band" id="pat"><div class="row"><div><h2>Your A4 pattern</h2><p><b id="pagecount"></b> in true size, plus a booklet with a picture of every step. Print at 100 %, never “fit to page”, and check the 5 cm line with a ruler.</p></div><div class="go"><button class="btn" id="pdf" type="button">Download the PDF</button><span id="pdfmsg" role="status"></span></div></div><div id="pages"></div></section>
+<section class="band" id="safe"><div><h2>For small children</h2><p>Under 3 years: use only felt and embroidery for eyes and noses. No buttons, beads or plastic eyes. Pull hard on every part before you give the toy away, and check the seams now and then.</p></div></section>
+</div>
+
+<div id="guide" hidden>
+<style>
+#g-list{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 26px}#g-list button{border:0;border-radius:24px;min-height:48px;padding:0 20px;font-weight:700;background:var(--bg)}#g-list [aria-current]{background:var(--ink);color:var(--bg)}.g1{background:var(--pink);padding-top:8px}#g-stage .pill{position:absolute;right:14px;bottom:14px;background:#3b1235;width:52px;height:52px;border-radius:26px;padding:0;display:grid;place-items:center}#g-how{padding-left:22px;margin:14px 0 18px}#g-how li{margin-bottom:8px}#g-how li::marker{font-weight:800;color:var(--thread)}#g-spec{margin:0}#g-spec div{display:grid;grid-template-columns:8.2em minmax(0,1fr);gap:10px;padding:8px 0;border-top:2px dashed color-mix(in srgb,var(--ink) 25%,transparent);font-size:16px}#g-spec dt{font-weight:700}#g-spec dd{margin:0}
+table{border-collapse:collapse;width:100%;margin-top:22px}th,td{text-align:left;padding:13px 16px 13px 0;border-bottom:2px dashed var(--line);vertical-align:top}th{font-weight:700}thead th{color:var(--mute)}@media(max-width:600px){table{font-size:15px}thead{display:none}tr{display:grid;padding:12px 0;border-bottom:2px dashed var(--line)}th,td{border:0;padding:2px 0}}
+</style>
+<section class="band g1"><h1>The five stitches</h1><div id="g-list"></div><div class="pl"><div id="g-stage" aria-label="Enlarged 3D animation of the stitch. Drag to look around."><button class="pill" type="button" id="g-play" aria-label="Pause"></button></div><div><h2 id="g-name"></h2><p id="g-short" style="margin-top:8px"></p><ol id="g-how"></ol><dl id="g-spec"></dl></div></div></section>
+<section class="band"><h2>Which needle?</h2><table><thead><tr><th>Needle</th><th>Use it for</th><th>Good to know</th></tr></thead><tbody><tr><th>Sharp, no. 7</th><td>Backstitch and running stitch in fleece</td><td>The normal hand sewing needle. If it feels hard to push, use a thimble, not a thicker needle.</td></tr><tr><th>Long needle, 6 to 8 cm</th><td>Ladder stitch, sewing on heads, arms and legs</td><td>Also called a doll needle. Reaches through a stuffed body.</td></tr><tr><th>Embroidery, no. 7</th><td>Faces: felt, noses, mouths</td><td>Same thickness as the sharp, with a bigger eye for thicker thread.</td></tr><tr><th>Machine: stretch or ballpoint, 75/11 or 90/14</th><td>All long seams in fleece and plush</td><td>The round tip slides between the fibres, so the machine skips fewer stitches.</td></tr></tbody></table></section>
+</div>
+</main>
+<style>footer{background:var(--pink);display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;align-items:center}footer b{font:400 26px/1 "Bagel Fat One",sans-serif}</style>
+<footer class="band"><b>Plysj</b><p>Every toy and pattern here is our own design. Free to sew for yourself and as gifts.</p></footer>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="geometry.js"></script><script src="projects.js"></script><script src="timeline.js"></script><script src="pdf.js"></script><script src="scene.js"></script><script src="stitches.js"></script><script src="app.js"></script>
+</body></html>
